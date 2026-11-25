@@ -8,3 +8,5 @@ coverage/
 Grandload/
 release/
 release/
+dist-preview/
+dist-private/
